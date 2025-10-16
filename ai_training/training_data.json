@@ -1,0 +1,734 @@
+[
+  {
+    "question": "What is a Full Stack Developer?",
+    "answer": "Design, develop, and maintain complete web applications from front-end user interfaces to back-end server logic and databases. Work with modern frameworks and technologies to build scalable, responsive applications."
+  },
+  {
+    "question": "What does a Full Stack Developer do?",
+    "answer": "Design, develop, and maintain complete web applications from front-end user interfaces to back-end server logic and databases. Work with modern frameworks and technologies to build scalable, responsive applications."
+  },
+  {
+    "question": "What skills are needed to become a Full Stack Developer?",
+    "answer": "To become a Full Stack Developer, you need skills in: JavaScript, React, Node.js, SQL, Git, REST APIs, HTML/CSS."
+  },
+  {
+    "question": "What skills are required for Full Stack Developer?",
+    "answer": "Key skills for Full Stack Developer include: JavaScript, React, Node.js, SQL, Git, REST APIs, HTML/CSS."
+  },
+  {
+    "question": "What is the salary range for a Full Stack Developer?",
+    "answer": "The salary range for a Full Stack Developer is typically $75,000 - $130,000 per year."
+  },
+  {
+    "question": "How much does a Full Stack Developer earn?",
+    "answer": "A Full Stack Developer typically earns between $75,000 and $130,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Full Stack Developer?",
+    "answer": "Becoming a Full Stack Developer is considered intermediate level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Full Stack Developer?",
+    "answer": "The difficulty level for becoming a Full Stack Developer is intermediate."
+  },
+  {
+    "question": "What are the job roles for a Full Stack Developer?",
+    "answer": "Common job roles include: Frontend Developer, Backend Developer, Full Stack Engineer, Web Developer."
+  },
+  {
+    "question": "What positions can I get as a Full Stack Developer?",
+    "answer": "Career positions include: Frontend Developer, Backend Developer, Full Stack Engineer, Web Developer."
+  },
+  {
+    "question": "Is there high demand for Full Stack Developers?",
+    "answer": "Yes, Full Stack Developers have high demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Full Stack Developer?",
+    "answer": "The job market for Full Stack Developers has high demand."
+  },
+  {
+    "question": "What certifications are useful for Full Stack Developer?",
+    "answer": "Relevant certifications include: AWS Certified Developer, MongoDB Certified Developer, Google Cloud Professional."
+  },
+  {
+    "question": "What category does Full Stack Developer fall under?",
+    "answer": "Full Stack Developer falls under the Information Technology category."
+  },
+  {
+    "question": "What is a Data Scientist?",
+    "answer": "Analyze complex data sets to extract insights, build predictive models, and help organizations make data-driven decisions. Use machine learning, statistics, and programming to solve business problems."
+  },
+  {
+    "question": "What does a Data Scientist do?",
+    "answer": "Analyze complex data sets to extract insights, build predictive models, and help organizations make data-driven decisions. Use machine learning, statistics, and programming to solve business problems."
+  },
+  {
+    "question": "What skills are needed to become a Data Scientist?",
+    "answer": "To become a Data Scientist, you need skills in: Python, Machine Learning, SQL, Statistics, TensorFlow, Data Visualization, R."
+  },
+  {
+    "question": "What skills are required for Data Scientist?",
+    "answer": "Key skills for Data Scientist include: Python, Machine Learning, SQL, Statistics, TensorFlow, Data Visualization, R."
+  },
+  {
+    "question": "What is the salary range for a Data Scientist?",
+    "answer": "The salary range for a Data Scientist is typically $90,000 - $160,000 per year."
+  },
+  {
+    "question": "How much does a Data Scientist earn?",
+    "answer": "A Data Scientist typically earns between $90,000 and $160,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Data Scientist?",
+    "answer": "Becoming a Data Scientist is considered advanced level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Data Scientist?",
+    "answer": "The difficulty level for becoming a Data Scientist is advanced."
+  },
+  {
+    "question": "What are the job roles for a Data Scientist?",
+    "answer": "Common job roles include: ML Engineer, Data Analyst, Research Scientist, AI Specialist."
+  },
+  {
+    "question": "What positions can I get as a Data Scientist?",
+    "answer": "Career positions include: ML Engineer, Data Analyst, Research Scientist, AI Specialist."
+  },
+  {
+    "question": "Is there high demand for Data Scientists?",
+    "answer": "Yes, Data Scientists have high demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Data Scientist?",
+    "answer": "The job market for Data Scientists has high demand."
+  },
+  {
+    "question": "What certifications are useful for Data Scientist?",
+    "answer": "Relevant certifications include: Google Data Analytics, AWS Machine Learning, Microsoft Data Science."
+  },
+  {
+    "question": "What category does Data Scientist fall under?",
+    "answer": "Data Scientist falls under the Data & Analytics category."
+  },
+  {
+    "question": "What is a UX/UI Designer?",
+    "answer": "Create intuitive, user-friendly interfaces for websites and applications. Conduct user research, create wireframes and prototypes, and design beautiful, functional user experiences."
+  },
+  {
+    "question": "What does a UX/UI Designer do?",
+    "answer": "Create intuitive, user-friendly interfaces for websites and applications. Conduct user research, create wireframes and prototypes, and design beautiful, functional user experiences."
+  },
+  {
+    "question": "What skills are needed to become a UX/UI Designer?",
+    "answer": "To become a UX/UI Designer, you need skills in: Figma, Adobe XD, User Research, Prototyping, Visual Design, Wireframing, Sketch."
+  },
+  {
+    "question": "What skills are required for UX/UI Designer?",
+    "answer": "Key skills for UX/UI Designer include: Figma, Adobe XD, User Research, Prototyping, Visual Design, Wireframing, Sketch."
+  },
+  {
+    "question": "What is the salary range for a UX/UI Designer?",
+    "answer": "The salary range for a UX/UI Designer is typically $65,000 - $110,000 per year."
+  },
+  {
+    "question": "How much does a UX/UI Designer earn?",
+    "answer": "A UX/UI Designer typically earns between $65,000 and $110,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a UX/UI Designer?",
+    "answer": "Becoming a UX/UI Designer is considered intermediate level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for UX/UI Designer?",
+    "answer": "The difficulty level for becoming a UX/UI Designer is intermediate."
+  },
+  {
+    "question": "What are the job roles for a UX/UI Designer?",
+    "answer": "Common job roles include: UI Designer, UX Designer, Product Designer, Interaction Designer."
+  },
+  {
+    "question": "What positions can I get as a UX/UI Designer?",
+    "answer": "Career positions include: UI Designer, UX Designer, Product Designer, Interaction Designer."
+  },
+  {
+    "question": "Is there high demand for UX/UI Designers?",
+    "answer": "Yes, UX/UI Designers have high demand in the job market."
+  },
+  {
+    "question": "What is the job market like for UX/UI Designer?",
+    "answer": "The job market for UX/UI Designers has high demand."
+  },
+  {
+    "question": "What certifications are useful for UX/UI Designer?",
+    "answer": "Relevant certifications include: Google UX Design Certificate, Adobe Certified Expert, Nielsen Norman Group UX."
+  },
+  {
+    "question": "What category does UX/UI Designer fall under?",
+    "answer": "UX/UI Designer falls under the Design & Creative category."
+  },
+  {
+    "question": "What is a Digital Marketing Specialist?",
+    "answer": "Plan and execute online marketing campaigns across multiple channels including social media, email, SEO, and paid advertising to drive brand awareness and customer acquisition."
+  },
+  {
+    "question": "What does a Digital Marketing Specialist do?",
+    "answer": "Plan and execute online marketing campaigns across multiple channels including social media, email, SEO, and paid advertising to drive brand awareness and customer acquisition."
+  },
+  {
+    "question": "What skills are needed to become a Digital Marketing Specialist?",
+    "answer": "To become a Digital Marketing Specialist, you need skills in: SEO, Google Ads, Social Media Marketing, Content Marketing, Analytics, Email Marketing."
+  },
+  {
+    "question": "What skills are required for Digital Marketing Specialist?",
+    "answer": "Key skills for Digital Marketing Specialist include: SEO, Google Ads, Social Media Marketing, Content Marketing, Analytics, Email Marketing."
+  },
+  {
+    "question": "What is the salary range for a Digital Marketing Specialist?",
+    "answer": "The salary range for a Digital Marketing Specialist is typically $50,000 - $85,000 per year."
+  },
+  {
+    "question": "How much does a Digital Marketing Specialist earn?",
+    "answer": "A Digital Marketing Specialist typically earns between $50,000 and $85,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Digital Marketing Specialist?",
+    "answer": "Becoming a Digital Marketing Specialist is considered entry level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Digital Marketing Specialist?",
+    "answer": "The difficulty level for becoming a Digital Marketing Specialist is entry."
+  },
+  {
+    "question": "What are the job roles for a Digital Marketing Specialist?",
+    "answer": "Common job roles include: Marketing Manager, SEO Specialist, Social Media Manager, Content Strategist."
+  },
+  {
+    "question": "What positions can I get as a Digital Marketing Specialist?",
+    "answer": "Career positions include: Marketing Manager, SEO Specialist, Social Media Manager, Content Strategist."
+  },
+  {
+    "question": "Is there high demand for Digital Marketing Specialists?",
+    "answer": "Yes, Digital Marketing Specialists have high demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Digital Marketing Specialist?",
+    "answer": "The job market for Digital Marketing Specialists has high demand."
+  },
+  {
+    "question": "What certifications are useful for Digital Marketing Specialist?",
+    "answer": "Relevant certifications include: Google Ads Certification, HubSpot Inbound Marketing, Facebook Blueprint."
+  },
+  {
+    "question": "What category does Digital Marketing Specialist fall under?",
+    "answer": "Digital Marketing Specialist falls under the Marketing category."
+  },
+  {
+    "question": "What is a Cloud Engineer?",
+    "answer": "Design, implement, and manage cloud infrastructure and services. Work with platforms like AWS, Azure, or Google Cloud to build scalable, secure, and cost-effective cloud solutions."
+  },
+  {
+    "question": "What does a Cloud Engineer do?",
+    "answer": "Design, implement, and manage cloud infrastructure and services. Work with platforms like AWS, Azure, or Google Cloud to build scalable, secure, and cost-effective cloud solutions."
+  },
+  {
+    "question": "What skills are needed to become a Cloud Engineer?",
+    "answer": "To become a Cloud Engineer, you need skills in: AWS, Azure, Docker, Kubernetes, Linux, Terraform, CI/CD."
+  },
+  {
+    "question": "What skills are required for Cloud Engineer?",
+    "answer": "Key skills for Cloud Engineer include: AWS, Azure, Docker, Kubernetes, Linux, Terraform, CI/CD."
+  },
+  {
+    "question": "What is the salary range for a Cloud Engineer?",
+    "answer": "The salary range for a Cloud Engineer is typically $90,000 - $150,000 per year."
+  },
+  {
+    "question": "How much does a Cloud Engineer earn?",
+    "answer": "A Cloud Engineer typically earns between $90,000 and $150,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Cloud Engineer?",
+    "answer": "Becoming a Cloud Engineer is considered advanced level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Cloud Engineer?",
+    "answer": "The difficulty level for becoming a Cloud Engineer is advanced."
+  },
+  {
+    "question": "What are the job roles for a Cloud Engineer?",
+    "answer": "Common job roles include: DevOps Engineer, Cloud Architect, Site Reliability Engineer, Platform Engineer."
+  },
+  {
+    "question": "What positions can I get as a Cloud Engineer?",
+    "answer": "Career positions include: DevOps Engineer, Cloud Architect, Site Reliability Engineer, Platform Engineer."
+  },
+  {
+    "question": "Is there high demand for Cloud Engineers?",
+    "answer": "Yes, Cloud Engineers have high demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Cloud Engineer?",
+    "answer": "The job market for Cloud Engineers has high demand."
+  },
+  {
+    "question": "What certifications are useful for Cloud Engineer?",
+    "answer": "Relevant certifications include: AWS Solutions Architect, Azure Administrator, Google Cloud Professional, Kubernetes Certified."
+  },
+  {
+    "question": "What category does Cloud Engineer fall under?",
+    "answer": "Cloud Engineer falls under the Information Technology category."
+  },
+  {
+    "question": "What is a Product Manager?",
+    "answer": "Lead product development from conception to launch. Define product vision, strategy, and roadmap while working with cross-functional teams to deliver valuable products to customers."
+  },
+  {
+    "question": "What does a Product Manager do?",
+    "answer": "Lead product development from conception to launch. Define product vision, strategy, and roadmap while working with cross-functional teams to deliver valuable products to customers."
+  },
+  {
+    "question": "What skills are needed to become a Product Manager?",
+    "answer": "To become a Product Manager, you need skills in: Product Strategy, Agile, User Research, Data Analysis, Communication, Roadmap Planning."
+  },
+  {
+    "question": "What skills are required for Product Manager?",
+    "answer": "Key skills for Product Manager include: Product Strategy, Agile, User Research, Data Analysis, Communication, Roadmap Planning."
+  },
+  {
+    "question": "What is the salary range for a Product Manager?",
+    "answer": "The salary range for a Product Manager is typically $85,000 - $140,000 per year."
+  },
+  {
+    "question": "How much does a Product Manager earn?",
+    "answer": "A Product Manager typically earns between $85,000 and $140,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Product Manager?",
+    "answer": "Becoming a Product Manager is considered intermediate level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Product Manager?",
+    "answer": "The difficulty level for becoming a Product Manager is intermediate."
+  },
+  {
+    "question": "What are the job roles for a Product Manager?",
+    "answer": "Common job roles include: Associate Product Manager, Senior Product Manager, Product Owner, Group Product Manager."
+  },
+  {
+    "question": "What positions can I get as a Product Manager?",
+    "answer": "Career positions include: Associate Product Manager, Senior Product Manager, Product Owner, Group Product Manager."
+  },
+  {
+    "question": "Is there high demand for Product Managers?",
+    "answer": "Yes, Product Managers have high demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Product Manager?",
+    "answer": "The job market for Product Managers has high demand."
+  },
+  {
+    "question": "What certifications are useful for Product Manager?",
+    "answer": "Relevant certifications include: Certified Scrum Product Owner, Product Management Certificate, Pragmatic Marketing."
+  },
+  {
+    "question": "What category does Product Manager fall under?",
+    "answer": "Product Manager falls under the Business & Management category."
+  },
+  {
+    "question": "What is a Cybersecurity Analyst?",
+    "answer": "Protect organizations from cyber threats by monitoring security systems, investigating incidents, and implementing security measures. Stay updated on latest security trends and vulnerabilities."
+  },
+  {
+    "question": "What does a Cybersecurity Analyst do?",
+    "answer": "Protect organizations from cyber threats by monitoring security systems, investigating incidents, and implementing security measures. Stay updated on latest security trends and vulnerabilities."
+  },
+  {
+    "question": "What skills are needed to become a Cybersecurity Analyst?",
+    "answer": "To become a Cybersecurity Analyst, you need skills in: Network Security, Penetration Testing, SIEM, Risk Assessment, Firewall Management, Incident Response."
+  },
+  {
+    "question": "What skills are required for Cybersecurity Analyst?",
+    "answer": "Key skills for Cybersecurity Analyst include: Network Security, Penetration Testing, SIEM, Risk Assessment, Firewall Management, Incident Response."
+  },
+  {
+    "question": "What is the salary range for a Cybersecurity Analyst?",
+    "answer": "The salary range for a Cybersecurity Analyst is typically $70,000 - $120,000 per year."
+  },
+  {
+    "question": "How much does a Cybersecurity Analyst earn?",
+    "answer": "A Cybersecurity Analyst typically earns between $70,000 and $120,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Cybersecurity Analyst?",
+    "answer": "Becoming a Cybersecurity Analyst is considered intermediate level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Cybersecurity Analyst?",
+    "answer": "The difficulty level for becoming a Cybersecurity Analyst is intermediate."
+  },
+  {
+    "question": "What are the job roles for a Cybersecurity Analyst?",
+    "answer": "Common job roles include: Security Engineer, Penetration Tester, Security Consultant, SOC Analyst."
+  },
+  {
+    "question": "What positions can I get as a Cybersecurity Analyst?",
+    "answer": "Career positions include: Security Engineer, Penetration Tester, Security Consultant, SOC Analyst."
+  },
+  {
+    "question": "Is there high demand for Cybersecurity Analysts?",
+    "answer": "Yes, Cybersecurity Analysts have high demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Cybersecurity Analyst?",
+    "answer": "The job market for Cybersecurity Analysts has high demand."
+  },
+  {
+    "question": "What certifications are useful for Cybersecurity Analyst?",
+    "answer": "Relevant certifications include: CISSP, CEH, CompTIA Security+, CISM."
+  },
+  {
+    "question": "What category does Cybersecurity Analyst fall under?",
+    "answer": "Cybersecurity Analyst falls under the Information Technology category."
+  },
+  {
+    "question": "What is a Mobile App Developer?",
+    "answer": "Design and build mobile applications for iOS and Android platforms. Create engaging, performant mobile experiences using native or cross-platform technologies."
+  },
+  {
+    "question": "What does a Mobile App Developer do?",
+    "answer": "Design and build mobile applications for iOS and Android platforms. Create engaging, performant mobile experiences using native or cross-platform technologies."
+  },
+  {
+    "question": "What skills are needed to become a Mobile App Developer?",
+    "answer": "To become a Mobile App Developer, you need skills in: Swift, Kotlin, React Native, Flutter, Mobile UI/UX, REST APIs, Firebase."
+  },
+  {
+    "question": "What skills are required for Mobile App Developer?",
+    "answer": "Key skills for Mobile App Developer include: Swift, Kotlin, React Native, Flutter, Mobile UI/UX, REST APIs, Firebase."
+  },
+  {
+    "question": "What is the salary range for a Mobile App Developer?",
+    "answer": "The salary range for a Mobile App Developer is typically $70,000 - $125,000 per year."
+  },
+  {
+    "question": "How much does a Mobile App Developer earn?",
+    "answer": "A Mobile App Developer typically earns between $70,000 and $125,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Mobile App Developer?",
+    "answer": "Becoming a Mobile App Developer is considered intermediate level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Mobile App Developer?",
+    "answer": "The difficulty level for becoming a Mobile App Developer is intermediate."
+  },
+  {
+    "question": "What are the job roles for a Mobile App Developer?",
+    "answer": "Common job roles include: iOS Developer, Android Developer, Mobile Engineer, App Developer."
+  },
+  {
+    "question": "What positions can I get as a Mobile App Developer?",
+    "answer": "Career positions include: iOS Developer, Android Developer, Mobile Engineer, App Developer."
+  },
+  {
+    "question": "Is there high demand for Mobile App Developers?",
+    "answer": "Yes, Mobile App Developers have high demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Mobile App Developer?",
+    "answer": "The job market for Mobile App Developers has high demand."
+  },
+  {
+    "question": "What certifications are useful for Mobile App Developer?",
+    "answer": "Relevant certifications include: Apple Certified iOS Developer, Google Associate Android Developer, Flutter Certified."
+  },
+  {
+    "question": "What category does Mobile App Developer fall under?",
+    "answer": "Mobile App Developer falls under the Information Technology category."
+  },
+  {
+    "question": "What is a Business Analyst?",
+    "answer": "Bridge the gap between business needs and technical solutions. Analyze business processes, gather requirements, and help organizations improve efficiency and achieve goals."
+  },
+  {
+    "question": "What does a Business Analyst do?",
+    "answer": "Bridge the gap between business needs and technical solutions. Analyze business processes, gather requirements, and help organizations improve efficiency and achieve goals."
+  },
+  {
+    "question": "What skills are needed to become a Business Analyst?",
+    "answer": "To become a Business Analyst, you need skills in: Requirements Analysis, SQL, Excel, Business Process Modeling, Data Analysis, Communication."
+  },
+  {
+    "question": "What skills are required for Business Analyst?",
+    "answer": "Key skills for Business Analyst include: Requirements Analysis, SQL, Excel, Business Process Modeling, Data Analysis, Communication."
+  },
+  {
+    "question": "What is the salary range for a Business Analyst?",
+    "answer": "The salary range for a Business Analyst is typically $60,000 - $95,000 per year."
+  },
+  {
+    "question": "How much does a Business Analyst earn?",
+    "answer": "A Business Analyst typically earns between $60,000 and $95,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Business Analyst?",
+    "answer": "Becoming a Business Analyst is considered entry level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Business Analyst?",
+    "answer": "The difficulty level for becoming a Business Analyst is entry."
+  },
+  {
+    "question": "What are the job roles for a Business Analyst?",
+    "answer": "Common job roles include: Systems Analyst, Process Analyst, Data Analyst, Business Intelligence Analyst."
+  },
+  {
+    "question": "What positions can I get as a Business Analyst?",
+    "answer": "Career positions include: Systems Analyst, Process Analyst, Data Analyst, Business Intelligence Analyst."
+  },
+  {
+    "question": "Is there high demand for Business Analysts?",
+    "answer": "Yes, Business Analysts have medium demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Business Analyst?",
+    "answer": "The job market for Business Analysts has medium demand."
+  },
+  {
+    "question": "What certifications are useful for Business Analyst?",
+    "answer": "Relevant certifications include: CBAP, PMI-PBA, Certified Business Analysis Professional."
+  },
+  {
+    "question": "What category does Business Analyst fall under?",
+    "answer": "Business Analyst falls under the Business & Management category."
+  },
+  {
+    "question": "What is a Mechanical Engineer?",
+    "answer": "Design, develop, and test mechanical devices and systems. Apply principles of physics and material science to create innovative solutions for manufacturing, automotive, and aerospace industries."
+  },
+  {
+    "question": "What does a Mechanical Engineer do?",
+    "answer": "Design, develop, and test mechanical devices and systems. Apply principles of physics and material science to create innovative solutions for manufacturing, automotive, and aerospace industries."
+  },
+  {
+    "question": "What skills are needed to become a Mechanical Engineer?",
+    "answer": "To become a Mechanical Engineer, you need skills in: CAD, SolidWorks, AutoCAD, Thermodynamics, Materials Science, Manufacturing Processes."
+  },
+  {
+    "question": "What skills are required for Mechanical Engineer?",
+    "answer": "Key skills for Mechanical Engineer include: CAD, SolidWorks, AutoCAD, Thermodynamics, Materials Science, Manufacturing Processes."
+  },
+  {
+    "question": "What is the salary range for a Mechanical Engineer?",
+    "answer": "The salary range for a Mechanical Engineer is typically $65,000 - $105,000 per year."
+  },
+  {
+    "question": "How much does a Mechanical Engineer earn?",
+    "answer": "A Mechanical Engineer typically earns between $65,000 and $105,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Mechanical Engineer?",
+    "answer": "Becoming a Mechanical Engineer is considered intermediate level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Mechanical Engineer?",
+    "answer": "The difficulty level for becoming a Mechanical Engineer is intermediate."
+  },
+  {
+    "question": "What are the job roles for a Mechanical Engineer?",
+    "answer": "Common job roles include: Design Engineer, Manufacturing Engineer, Project Engineer, R&D Engineer."
+  },
+  {
+    "question": "What positions can I get as a Mechanical Engineer?",
+    "answer": "Career positions include: Design Engineer, Manufacturing Engineer, Project Engineer, R&D Engineer."
+  },
+  {
+    "question": "Is there high demand for Mechanical Engineers?",
+    "answer": "Yes, Mechanical Engineers have medium demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Mechanical Engineer?",
+    "answer": "The job market for Mechanical Engineers has medium demand."
+  },
+  {
+    "question": "What certifications are useful for Mechanical Engineer?",
+    "answer": "Relevant certifications include: PE License, Six Sigma Certification, SOLIDWORKS Certification."
+  },
+  {
+    "question": "What category does Mechanical Engineer fall under?",
+    "answer": "Mechanical Engineer falls under the Engineering category."
+  },
+  {
+    "question": "What is a Content Writer?",
+    "answer": "Create engaging, high-quality written content for websites, blogs, social media, and marketing materials. Research topics, write compelling copy, and optimize content for SEO."
+  },
+  {
+    "question": "What does a Content Writer do?",
+    "answer": "Create engaging, high-quality written content for websites, blogs, social media, and marketing materials. Research topics, write compelling copy, and optimize content for SEO."
+  },
+  {
+    "question": "What skills are needed to become a Content Writer?",
+    "answer": "To become a Content Writer, you need skills in: Content Writing, SEO, Research, Editing, Content Strategy, WordPress, Social Media."
+  },
+  {
+    "question": "What skills are required for Content Writer?",
+    "answer": "Key skills for Content Writer include: Content Writing, SEO, Research, Editing, Content Strategy, WordPress, Social Media."
+  },
+  {
+    "question": "What is the salary range for a Content Writer?",
+    "answer": "The salary range for a Content Writer is typically $40,000 - $70,000 per year."
+  },
+  {
+    "question": "How much does a Content Writer earn?",
+    "answer": "A Content Writer typically earns between $40,000 and $70,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Content Writer?",
+    "answer": "Becoming a Content Writer is considered entry level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Content Writer?",
+    "answer": "The difficulty level for becoming a Content Writer is entry."
+  },
+  {
+    "question": "What are the job roles for a Content Writer?",
+    "answer": "Common job roles include: Copywriter, Content Strategist, Technical Writer, Blog Writer, Social Media Writer."
+  },
+  {
+    "question": "What positions can I get as a Content Writer?",
+    "answer": "Career positions include: Copywriter, Content Strategist, Technical Writer, Blog Writer, Social Media Writer."
+  },
+  {
+    "question": "Is there high demand for Content Writers?",
+    "answer": "Yes, Content Writers have medium demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Content Writer?",
+    "answer": "The job market for Content Writers has medium demand."
+  },
+  {
+    "question": "What certifications are useful for Content Writer?",
+    "answer": "Relevant certifications include: HubSpot Content Marketing, Google Analytics, Content Marketing Institute."
+  },
+  {
+    "question": "What category does Content Writer fall under?",
+    "answer": "Content Writer falls under the Marketing category."
+  },
+  {
+    "question": "What is a Healthcare Data Analyst?",
+    "answer": "Analyze healthcare data to improve patient outcomes, reduce costs, and optimize hospital operations. Work with electronic health records, clinical data, and healthcare metrics."
+  },
+  {
+    "question": "What does a Healthcare Data Analyst do?",
+    "answer": "Analyze healthcare data to improve patient outcomes, reduce costs, and optimize hospital operations. Work with electronic health records, clinical data, and healthcare metrics."
+  },
+  {
+    "question": "What skills are needed to become a Healthcare Data Analyst?",
+    "answer": "To become a Healthcare Data Analyst, you need skills in: SQL, Healthcare Analytics, Excel, Tableau, HIPAA Compliance, Statistical Analysis, Python."
+  },
+  {
+    "question": "What skills are required for Healthcare Data Analyst?",
+    "answer": "Key skills for Healthcare Data Analyst include: SQL, Healthcare Analytics, Excel, Tableau, HIPAA Compliance, Statistical Analysis, Python."
+  },
+  {
+    "question": "What is the salary range for a Healthcare Data Analyst?",
+    "answer": "The salary range for a Healthcare Data Analyst is typically $65,000 - $100,000 per year."
+  },
+  {
+    "question": "How much does a Healthcare Data Analyst earn?",
+    "answer": "A Healthcare Data Analyst typically earns between $65,000 and $100,000 per year."
+  },
+  {
+    "question": "How difficult is it to become a Healthcare Data Analyst?",
+    "answer": "Becoming a Healthcare Data Analyst is considered intermediate level difficulty."
+  },
+  {
+    "question": "What is the difficulty level for Healthcare Data Analyst?",
+    "answer": "The difficulty level for becoming a Healthcare Data Analyst is intermediate."
+  },
+  {
+    "question": "What are the job roles for a Healthcare Data Analyst?",
+    "answer": "Common job roles include: Clinical Data Analyst, Healthcare Business Analyst, Health Informatics Specialist."
+  },
+  {
+    "question": "What positions can I get as a Healthcare Data Analyst?",
+    "answer": "Career positions include: Clinical Data Analyst, Healthcare Business Analyst, Health Informatics Specialist."
+  },
+  {
+    "question": "Is there high demand for Healthcare Data Analysts?",
+    "answer": "Yes, Healthcare Data Analysts have high demand in the job market."
+  },
+  {
+    "question": "What is the job market like for Healthcare Data Analyst?",
+    "answer": "The job market for Healthcare Data Analysts has high demand."
+  },
+  {
+    "question": "What certifications are useful for Healthcare Data Analyst?",
+    "answer": "Relevant certifications include: Certified Health Data Analyst, Healthcare Analytics Certification, Epic Certification."
+  },
+  {
+    "question": "What category does Healthcare Data Analyst fall under?",
+    "answer": "Healthcare Data Analyst falls under the Healthcare category."
+  },
+  {
+    "question": "What is the best way to start a career in tech?",
+    "answer": "Start by learning programming basics, build projects, network on LinkedIn, and consider certifications or bootcamps."
+  },
+  {
+    "question": "How do I improve my resume?",
+    "answer": "Tailor your resume to each job, highlight achievements with metrics, use action verbs, and keep it concise (1 page)."
+  },
+  {
+    "question": "What are soft skills?",
+    "answer": "Soft skills include communication, teamwork, problem-solving, adaptability, leadership, and time management."
+  },
+  {
+    "question": "How do I prepare for a job interview?",
+    "answer": "Research the company, practice common questions, prepare questions for interviewer, and follow up with a thank-you email."
+  },
+  {
+    "question": "What is work-life balance?",
+    "answer": "Work-life balance means maintaining a healthy equilibrium between professional responsibilities and personal life."
+  },
+  {
+    "question": "How do I negotiate salary?",
+    "answer": "Research market rates, know your worth, practice your pitch, and be prepared to walk away if needed."
+  },
+  {
+    "question": "What are the benefits of continuous learning?",
+    "answer": "Continuous learning keeps you competitive, opens new opportunities, boosts confidence, and prevents skill obsolescence."
+  },
+  {
+    "question": "How do I find a mentor?",
+    "answer": "Network on LinkedIn, join professional groups, attend industry events, and reach out to people you admire."
+  },
+  {
+    "question": "What is career development?",
+    "answer": "Career development involves planning, learning new skills, taking on challenges, and progressing in your professional journey."
+  },
+  {
+    "question": "How do I handle workplace stress?",
+    "answer": "Take breaks, exercise, maintain work-life balance, talk to colleagues, and consider professional help if needed."
+  },
+  {
+    "question": "What are technical skills?",
+    "answer": "Technical skills are specific abilities related to tools, software, programming languages, and specialized knowledge required for particular jobs."
+  },
+  {
+    "question": "How do I transition to a new career?",
+    "answer": "Assess your transferable skills, identify target careers, gain relevant education/training, network, and start with entry-level positions."
+  },
+  {
+    "question": "What is job satisfaction?",
+    "answer": "Job satisfaction is the level of contentment and fulfillment you feel about your work, influenced by factors like compensation, work environment, and growth opportunities."
+  },
+  {
+    "question": "How do I build a professional network?",
+    "answer": "Attend industry events, join professional groups, use LinkedIn actively, participate in online communities, and maintain regular contact with connections."
+  },
+  {
+    "question": "What are the most in-demand skills?",
+    "answer": "Currently in-demand skills include programming, data analysis, cloud computing, AI/ML, digital marketing, and cybersecurity."
+  }
+]
