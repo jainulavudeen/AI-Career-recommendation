@@ -5,40 +5,37 @@
 - [x] Set up Python virtual environment
 - [x] Install required packages (transformers, torch, datasets, scikit-learn, pandas)
 
-## 2. Data Preparation
-- [ ] Update prepare_data.py with actual Supabase credentials
-- [ ] Extract career data from Supabase database
-- [ ] Create comprehensive Q&A pairs from career data
-- [ ] Add more general knowledge Q&A pairs
-- [ ] Save training data to JSON format
+## 2. Data Preparation - Phase 1: Enhanced Q&A ✅
+- [x] Create comprehensive training_data.json with career-specific Q&A
+- [x] Add general knowledge Q&A pairs (career advice, soft skills, etc.)
+- [x] Add course-related Q&A pairs
 
-## 3. Model Training
-- [ ] Run prepare_data.py to generate training data
-- [ ] Execute train_model.py to fine-tune DistilBERT model
-- [ ] Validate model performance on test questions
-- [ ] Save trained model
+## 3. Data Preparation - Phase 2: New Features
+- [x] Create migration file for learning resources/courses
+- [x] Add sample courses for each career (5-10 per career)
+- [x] Update prepare_data.py to generate enhanced training data
+- [x] Include course Q&A in training data generation
 
-## 4. Model Conversion
-- [ ] Install tensorflowjs package
-- [ ] Run convert_to_tfjs.py to convert PyTorch model to TensorFlow.js
-- [ ] Test the converted model
+## 4. Model Training Updates
+- [ ] Update train_model.py with improved preprocessing
+- [ ] Add course-related context to model training
+- [ ] Optimize training parameters
+- [ ] Run model training with new datasets
 
-## 5. Frontend Integration
-- [ ] Install @tensorflow/tfjs and @tensorflow-models/bert in React app
-- [ ] Create a new AI service file for model inference
-- [ ] Update Chatbot.tsx to use the trained model instead of hardcoded responses
-- [ ] Implement proper context management for Q&A
-- [ ] Add loading states and error handling
+## 5. Course Database Integration
+- [ ] Run new migration for learning resources
+- [ ] Verify courses are properly linked to careers
+- [ ] Test course retrieval in chatbot responses
 
-## 6. Testing and Deployment
-- [ ] Test chatbot with various career-related questions
+## 6. Testing and Validation
+- [ ] Test chatbot with career-specific questions
 - [ ] Test with general knowledge questions
-- [ ] Optimize model size for web deployment
-- [ ] Add fallback responses for out-of-scope questions
-- [ ] Deploy and verify in production
+- [ ] Test with course-related queries
+- [ ] Validate model responses are accurate
 
 ## Notes
 - Training may take several hours depending on hardware
 - Model size needs to be optimized for web deployment
 - Consider using a simpler model if performance is an issue
 - May need to implement caching for better user experience
+

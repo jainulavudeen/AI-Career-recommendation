@@ -3,11 +3,76 @@ import { createClient } from '@supabase/supabase-js';
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
-if (!supabaseUrl || !supabaseAnonKey) {
-  throw new Error('Missing Supabase environment variables');
-}
+// Demo user data
+const demoUser = {
+  id: 'demo-user-123',
+  email: 'demo@example.com',
+  created_at: new Date().toISOString(),
+};
 
-export const supabase = createClient(supabaseUrl, supabaseAnonKey);
+// Create a mock client for demo mode when credentials are missing
+const createDemoClient = () => {
+  console.warn('Supabase credentials not found. Running in demo mode with mock data.');
+  
+  let currentUser = null;
+  const listeners: ((event: string, session: any) => void)[] = [];
+
+  return {
+    auth: {
+      getSession: async () => ({ 
+        data: { session: currentUser ? { user: currentUser, access_token: 'demo-token' } : null } 
+      }),
+      signInWithPassword: async ({ email }: { email?: string }) => {
+        // Auto-login with demo user
+        currentUser = { ...demoUser, email: email || 'demo@example.com' };
+        listeners.forEach(cb => cb('SIGNED_IN', { user: currentUser }));
+        return { 
+          data: { user: currentUser, session: { user: currentUser, access_token: 'demo-token' } }, 
+          error: null 
+        };
+      },
+      signUp: async ({ email }: { email?: string }) => {
+        // Auto-create demo user
+        currentUser = { ...demoUser, email: email || 'demo@example.com' };
+        listeners.forEach(cb => cb('SIGNED_IN', { user: currentUser }));
+        return { 
+          data: { user: currentUser, session: { user: currentUser, access_token: 'demo-token' } }, 
+          error: null 
+        };
+      },
+      signOut: async () => {
+        currentUser = null;
+        listeners.forEach(cb => cb('SIGNED_OUT', null));
+      },
+      onAuthStateChange: (callback: (event: string, session: any) => void) => {
+        listeners.push(callback);
+        return { data: { subscription: { unsubscribe: () => {
+          listeners.splice(listeners.indexOf(callback), 1);
+        }}}};
+      },
+    },
+    from: () => ({
+      select: () => ({
+        eq: () => ({
+          single: async () => ({ data: null, error: null }),
+          order: async () => ({ data: [], error: null }),
+        }),
+        order: async () => ({ data: [], error: null }),
+        insert: async ({}) => ({ data: null, error: null }),
+        update: () => ({
+          eq: async () => ({ data: null, error: null }),
+        }),
+        delete: () => ({
+          eq: async () => ({ data: null, error: null }),
+        }),
+      }),
+    }),
+  };
+};
+
+export const supabase = (supabaseUrl && supabaseAnonKey)
+  ? createClient(supabaseUrl, supabaseAnonKey)
+  : createDemoClient() as any;
 
 export type Database = {
   public: {

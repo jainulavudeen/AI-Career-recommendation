@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { Navbar } from './components/Navbar';
@@ -10,6 +10,7 @@ import { Dashboard } from './pages/Dashboard';
 import { Recommendations } from './pages/Recommendations';
 import { CareerDetail } from './pages/CareerDetail';
 import { Explorer } from './pages/Explorer';
+import { supabase } from './lib/supabase';
 
 type Page = 'landing' | 'login' | 'register' | 'questionnaire' | 'chatbot' | 'dashboard' | 'recommendations' | 'career-detail' | 'explorer';
 
@@ -17,6 +18,7 @@ function AppContent() {
   const { user, loading } = useAuth();
   const [currentPage, setCurrentPage] = useState<Page>('landing');
   const [pageData, setPageData] = useState<any>(null);
+  const [checkedProfile, setCheckedProfile] = useState(false);
 
   const handleNavigate = (page: string, data?: any) => {
     setCurrentPage(page as Page);
@@ -26,6 +28,51 @@ function AppContent() {
       setPageData(null);
     }
   };
+
+  // Check if user has profile and questionnaire, then navigate appropriately
+  useEffect(() => {
+    if (!loading && user && !checkedProfile) {
+      const checkUserStatus = async () => {
+        try {
+          // Check if profile exists
+          const { data: profile } = await supabase
+            .from('profiles')
+            .select('id')
+            .eq('id', user.id)
+            .single();
+          
+          if (profile) {
+            // Check if questionnaire exists
+            const { data: questionnaire } = await supabase
+              .from('questionnaire_responses')
+              .select('id')
+              .eq('user_id', user.id)
+              .single();
+            
+            if (questionnaire) {
+              // Has both profile and questionnaire, go to dashboard
+              setCurrentPage('dashboard');
+            } else {
+              // Has profile but no questionnaire, go to questionnaire
+              setCurrentPage('questionnaire');
+            }
+          }
+          // If no profile, stay on current page (will be redirected by Auth page)
+        } catch (error) {
+          // Profile or questionnaire doesn't exist yet
+          console.log('Profile check returned:', error);
+        }
+        setCheckedProfile(true);
+      };
+      
+      checkUserStatus();
+    }
+    
+    // Reset checkedProfile when user changes
+    if (!user) {
+      setCheckedProfile(false);
+    }
+  }, [user, loading, checkedProfile]);
 
   if (loading) {
     return (
@@ -91,3 +138,4 @@ function App() {
 }
 
 export default App;
+
